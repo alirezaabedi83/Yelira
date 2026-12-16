@@ -22,7 +22,7 @@ export function parseBackup(x:unknown):{decks:Deck[];cards:Flashcard[]}{
 }
 function validReview(x:unknown):x is Review{return obj(x)&&card(x.before)&&card(x.after)&&x.before.id===x.after.id&&typeof x.correct==='boolean'&&typeof x.expired==='boolean';}
 function validSession(x:unknown,data:Pick<Data,'decks'|'cards'>):x is StudySession{
- if(!obj(x)||!str(x.deckId)||!data.decks.some(d=>d.id===x.deckId)||!Array.isArray(x.queue)||!x.queue.every(str)||!unique(x.queue)||!Array.isArray(x.reviews)||!x.reviews.every(validReview)||x.reviews.length>=x.queue.length||!time(x.started)||typeof x.timed!=='boolean'||typeof x.testMode!=='boolean')return false;
+ if(!obj(x)||!str(x.deckId)||!data.decks.some(d=>d.id===x.deckId)||!Array.isArray(x.queue)||!x.queue.every(str)||!unique(x.queue)||!Array.isArray(x.reviews)||!x.reviews.every(validReview)||x.queue.length===0||x.reviews.length>x.queue.length||!time(x.started)||typeof x.timed!=='boolean'||typeof x.testMode!=='boolean')return false;
  const queue:string[]=x.queue;const reviews:Review[]=x.reviews;return queue.every(id=>data.cards.some(c=>c.id===id&&c.deckId===x.deckId))&&reviews.every((r,i)=>r.before.id===queue[i]&&r.before.deckId===x.deckId&&r.after.deckId===x.deckId&&data.cards.some(c=>c.id===r.after.id&&c.box===r.after.box&&c.due===r.after.due));
 }
 export function decode(raw:string|null):{data:Data;warning:string}{
