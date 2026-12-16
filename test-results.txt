@@ -1,0 +1,182 @@
+
+> yelira@1.0.0 test
+> tsc -p tsconfig.test.json && node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: box 1, correct true, minutes true
+ok 1 - box 1, correct true, minutes true
+  ---
+  duration_ms: 1.0403
+  type: 'test'
+  ...
+# Subtest: box 1, correct true, minutes false
+ok 2 - box 1, correct true, minutes false
+  ---
+  duration_ms: 0.143726
+  type: 'test'
+  ...
+# Subtest: box 1, correct false, minutes true
+ok 3 - box 1, correct false, minutes true
+  ---
+  duration_ms: 0.068163
+  type: 'test'
+  ...
+# Subtest: box 1, correct false, minutes false
+ok 4 - box 1, correct false, minutes false
+  ---
+  duration_ms: 0.061803
+  type: 'test'
+  ...
+# Subtest: box 2, correct true, minutes true
+ok 5 - box 2, correct true, minutes true
+  ---
+  duration_ms: 0.116085
+  type: 'test'
+  ...
+# Subtest: box 2, correct true, minutes false
+ok 6 - box 2, correct true, minutes false
+  ---
+  duration_ms: 0.062724
+  type: 'test'
+  ...
+# Subtest: box 2, correct false, minutes true
+ok 7 - box 2, correct false, minutes true
+  ---
+  duration_ms: 0.130207
+  type: 'test'
+  ...
+# Subtest: box 2, correct false, minutes false
+ok 8 - box 2, correct false, minutes false
+  ---
+  duration_ms: 1.426753
+  type: 'test'
+  ...
+# Subtest: box 3, correct true, minutes true
+ok 9 - box 3, correct true, minutes true
+  ---
+  duration_ms: 0.249556
+  type: 'test'
+  ...
+# Subtest: box 3, correct true, minutes false
+ok 10 - box 3, correct true, minutes false
+  ---
+  duration_ms: 0.262806
+  type: 'test'
+  ...
+# Subtest: box 3, correct false, minutes true
+ok 11 - box 3, correct false, minutes true
+  ---
+  duration_ms: 0.336017
+  type: 'test'
+  ...
+# Subtest: box 3, correct false, minutes false
+ok 12 - box 3, correct false, minutes false
+  ---
+  duration_ms: 0.050856
+  type: 'test'
+  ...
+# Subtest: box 4, correct true, minutes true
+ok 13 - box 4, correct true, minutes true
+  ---
+  duration_ms: 0.035934
+  type: 'test'
+  ...
+# Subtest: box 4, correct true, minutes false
+ok 14 - box 4, correct true, minutes false
+  ---
+  duration_ms: 0.032129
+  type: 'test'
+  ...
+# Subtest: box 4, correct false, minutes true
+ok 15 - box 4, correct false, minutes true
+  ---
+  duration_ms: 0.029935
+  type: 'test'
+  ...
+# Subtest: box 4, correct false, minutes false
+ok 16 - box 4, correct false, minutes false
+  ---
+  duration_ms: 0.027592
+  type: 'test'
+  ...
+# Subtest: box 5, correct true, minutes true
+ok 17 - box 5, correct true, minutes true
+  ---
+  duration_ms: 0.027001
+  type: 'test'
+  ...
+# Subtest: box 5, correct true, minutes false
+ok 18 - box 5, correct true, minutes false
+  ---
+  duration_ms: 0.02614
+  type: 'test'
+  ...
+# Subtest: box 5, correct false, minutes true
+ok 19 - box 5, correct false, minutes true
+  ---
+  duration_ms: 0.027141
+  type: 'test'
+  ...
+# Subtest: box 5, correct false, minutes false
+ok 20 - box 5, correct false, minutes false
+  ---
+  duration_ms: 0.027382
+  type: 'test'
+  ...
+# Subtest: cloze preserves state on reorder and creates only new blanks
+ok 21 - cloze preserves state on reorder and creates only new blanks
+  ---
+  duration_ms: 0.513866
+  type: 'test'
+  ...
+# Subtest: cloze duplicates and invalid input
+ok 22 - cloze duplicates and invalid input
+  ---
+  duration_ms: 0.346813
+  type: 'test'
+  ...
+# Subtest: storage rejects malformed and dangling cards
+ok 23 - storage rejects malformed and dangling cards
+  ---
+  duration_ms: 0.471712
+  type: 'test'
+  ...
+# Subtest: session ordering, resume, duplicate rejection and undo redo
+ok 24 - session ordering, resume, duplicate rejection and undo redo
+  ---
+  duration_ms: 1.13936
+  type: 'test'
+  ...
+# Subtest: timed expiry and no undo
+ok 25 - timed expiry and no undo
+  ---
+  duration_ms: 0.102825
+  type: 'test'
+  ...
+# Subtest: search and due filter combined
+ok 26 - search and due filter combined
+  ---
+  duration_ms: 0.119961
+  type: 'test'
+  ...
+# Subtest: no due cards
+ok 27 - no due cards
+  ---
+  duration_ms: 0.09948
+  type: 'test'
+  ...
+# Subtest: completed session survives reload before results
+ok 28 - completed session survives reload before results
+  ---
+  duration_ms: 0.542028
+  type: 'test'
+  ...
+1..28
+# tests 28
+# suites 0
+# pass 28
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 99.251898
