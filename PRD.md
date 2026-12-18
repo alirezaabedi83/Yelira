@@ -1,4 +1,4 @@
 # Yelira — Product requirements
-A Persian RTL, client-side Leitner flashcard application. No server, account or external API.
+A Persian , client-side Leitner flashcard application. No server, account or external API.
 
 Acceptance criteria: create/edit/delete unique named decks and nonempty cards; cascade deck deletion after confirmation. Persist validated data and unfinished sessions. New cards are due immediately in box 1; correct moves up to box 5, incorrect resets to box 1; schedule by destination box (1,2,4,8,16 days or minutes). Study due cards oldest first, one active session, reveal before grading, resume after reload, early finish and accurate statistics. Timed mode: 15 seconds, last-five-second warning, expiry counts wrong, no duplicate grading, reload restarts current timer. Search question/answer and filter due status simultaneously. Validate JSON imports before replacing data; export decks/cards. Cloze generates one independent card per blank, preserving unchanged review state on edits. Normal study supports undo/redo; written quiz is independent of scheduling. Responsive accessible cream/olive interface. No unnecessary animation or dependencies.
