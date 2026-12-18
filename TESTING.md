@@ -25,3 +25,9 @@ Actual environment: Node v22.16.0, npm 10.9.2, globally available TypeScript. `n
 | Full typecheck and build | Successful after dependency install |
 
 Known design decisions: duplicate identical Cloze blanks identified by their occurrence number; indistinguishable repeated occurrences cannot retain identity across arbitrary deletion/reordering. Editing cards during an active session of that deck is blocked. Leaving study screen unmounts transient timer and undo history; reload also resets both. These behaviors need browser verification and may require adjustment for stricter acceptance.
+
+## Formatting and Vite type declarations — 2026-12-18
+- Added `src/vite-env.d.ts` referencing `vite/client` to address the reported CSS side-effect import diagnostic in VS Code. No suppression directives or new runtime dependencies were added.
+- Reformatted the TypeScript, TSX, JavaScript tests, CSS, HTML and JSON configuration with two-space indentation. Compared the emitted JavaScript syntax tokens before and after formatting all ten existing TS/TSX/MJS files; they matched. Compared parsed CSS rules and declarations before and after formatting; they matched.
+- Ran `npm test` again: 28 passed, 0 failed (see `test-results.txt`).
+- The user reported that the earlier version starts successfully in their browser. This revision's full typecheck/build and VS Code diagnostic have not been independently verified with installed Vite/React dependencies; `npm run typecheck` remains blocked in this environment by missing dependencies. Check locally using `npm run typecheck` and `npm run build`.

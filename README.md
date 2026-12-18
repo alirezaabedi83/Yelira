@@ -33,3 +33,9 @@ React و React DOM برای رابط؛ Vite برای توسعه و ساخت؛ Ty
 
 ## وضعیت بررسی
 28 تست مستقل در محیط تولید با tsc و Node موفق شدند. npm install به دلیل EAI_AGAIN (DNS registry.npmjs.org) ناموفق بود، بنابراین lockfile ایجاد نشده و typecheck کل رابط، build و تست مرورگر تایید نشده‌اند. برای چک‌لیست تست دستی به TESTING.md مراجعه کنید. پوشه .git شامل کامیت‌های واقعی همین فرایند است، نه تاریخچه ساختگی. محتوای مستندات و سورس با AI تولید شده است.
+
+## VS Code and CSS imports
+
+The project includes `src/vite-env.d.ts` with Vite's client type definitions. If VS Code continues to show an outdated diagnostic after installing dependencies, run **TypeScript: Restart TS Server** from the Command Palette, and select the workspace TypeScript version. For verification, run `npm run typecheck`, `npm test`, and `npm run build`.
+
+The source uses two-space indentation; `.editorconfig` records the formatting preferences. When applying the formatting revision to an existing checkout, preserve your local `package-lock.json` and any other changes you made.
